@@ -1,0 +1,25 @@
+.apple-text{
+    margin-bottom:50px;
+    background-color: rgb(227,65,64);
+    font-size: 24px;
+    color:white;
+    text-align: center;
+    padding-top:20px ;
+    padding-bottom: 20px;
+    font-family: Roboto;
+}
+
+.span-example{
+    text-decoration: none;
+    color:antiquewhite;
+    font-weight: bold;
+    cursor: pointer;
+}
+.span-example:hover{
+    text-decoration: underline;
+}
+
+.span-example:active{
+    text-decoration: underline ;
+
+}
